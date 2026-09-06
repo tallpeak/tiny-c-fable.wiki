@@ -5,4 +5,4 @@ To document agentic development attempts, fixing each *.tc in reference/tiny-c/S
 Harness | Model | Program | Result
 ------ | ------ | ------ | ------ 
 opencode | Nemotron | roman.tc | Failed
-t3.code | GPT5.6 Luna | roman.tc | ?
+t3.code | GPT5.6 Luna | roman.tc | SUCCESS!
