@@ -7,6 +7,9 @@ Harness | Model | Program | Result
 opencode | Nemotron | roman.tc | Failed
 t3.code | GPT5.6 Luna | roman.tc | SUCCESS!
 
+Also see this summary of MC calls left unimplemented:
+https://reports.qomph.com/shared/AGENTS.html
+
 More test output, using foreach in powershell
 ```powershell
 PS …\dev\tiny-c-fable-core> .\runall.ps1
